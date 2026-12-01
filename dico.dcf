@@ -1,0 +1,959 @@
+﻿[Dictionary]
+Version=CSPro 7.7
+Label=dico
+Name=DICO_DICT
+RecordTypeStart=1
+RecordTypeLen=1
+Positions=Relative
+ZeroFill=No
+DecimalChar=Yes
+SecurityOptions=7E43CC6A07013569CBFFBCBA79EBFAC9FDCD169DC8220558A537A648ACFF97A9
+
+[Level]
+Label=dico Level
+Name=DICO_LEVEL
+
+[IdItems]
+
+[Item]
+Label=Région
+Name=S0Q1
+Start=2
+Len=2
+DataType=Numeric
+ZeroFill=Yes
+
+[ValueSet]
+Label=Région du Burkina
+Name=S0Q1_VS1
+Value=2;Centre-sud
+Value=3;Centre-Ouest
+Value=4;Centre-Nord
+Value=5;Centre-est
+Value=6;Plateau central
+Value=7;Hauts bassins
+Value=8;Cascades
+Value=9;Est
+Value=10;Nord
+Value=11;Sahel
+Value=12;Boucle du Mouhoun
+Value=13;Sud-ouest
+Value=1;Centre
+
+[Item]
+Label=Ville provinciale ou quartier
+Name=S0Q2
+Start=4
+Len=2
+DataType=Numeric
+ZeroFill=Yes
+
+[ValueSet]
+Label=Ville provinciale du centre
+Name=C_VS
+Value=1;Ouagadougou
+
+[ValueSet]
+Label=Ville provinciale du centre sud
+Name=CS_VS
+Value=2;Kombissiri
+Value=3;Po
+Value=4;Manga
+
+[ValueSet]
+Label=Ville provinciale du centre ouest
+Name=CO_VS
+Value=5;Koudougou
+Value=6;Réo
+Value=7;Léo
+Value=8;Sapouy
+
+[ValueSet]
+Label=Ville provinciale du centre nord
+Name=CN_VS
+Value=9;Kongoussi
+Value=10;Boulsa
+Value=11;Kaya
+
+[ValueSet]
+Label=Ville provinciale du centre est
+Name=CE_VS
+Value=12;Tenkodogo
+Value=13;Ouargaye
+Value=14;Koupèla
+
+[ValueSet]
+Label=Ville provinciale du Plateau Central
+Name=PC_VS
+Value=15;Zorgho
+Value=16;Boussé
+Value=17;Ziniaré
+
+[ValueSet]
+Label=Ville provinciale du Houet
+Name=HO_VS
+Value=18;Bobo-Dioulasso
+Value=19;Orodara
+Value=20;Houndé
+
+[ValueSet]
+Label=Ville provinciale de la Comoé
+Name=COM_VS
+Value=21;Banfora
+Value=22;Tapoa
+
+[ValueSet]
+Label=Ville provinciale de l'Est
+Name=ES_VS
+Value=23;Bogandé
+Value=24;Fada N'Gourma
+Value=25;Gayeri
+Value=26;Pama
+Value=27;Diapaga
+
+[ValueSet]
+Label=Ville provinciale du Nord
+Name=NO_VS
+Value=28;Titao
+Value=29;Yako
+Value=30;Ouahigouya
+Value=31;Gourcy
+
+[ValueSet]
+Label=Ville provinciale du Sahel
+Name=SA_VS
+Value=32;Gorom-Gorom
+Value=33;Dori
+Value=34;Djibo
+Value=35;Sebba
+
+[ValueSet]
+Label=Ville provinciale du Mouhoun
+Name=MO_VS
+Value=36;Boromo
+Value=37;Solenzo
+Value=38;Nouna
+Value=39;Dédougou
+Value=40;Toma
+Value=41;Tougan
+
+[ValueSet]
+Label=Ville provinciale du Sud ouest
+Name=SO_VS
+Value=42;Diébougou
+Value=43;Dano
+Value=44;Batié
+Value=45;Gaoua
+
+[Item]
+Label=Numéro de l'individu
+Name=S0Q3
+Start=6
+Len=6
+DataType=Numeric
+ZeroFill=Yes
+
+[Item]
+Label=Date de l'interview
+Name=S0Q4
+Start=12
+Len=10
+DataType=Alpha
+
+[Item]
+Label=Heure de début
+Name=S0Q5
+Start=22
+Len=6
+DataType=Alpha
+
+[Item]
+Label=Heure de fin
+Name=S0Q6
+Start=28
+Len=6
+DataType=Alpha
+
+[Record]
+Label=SECTION 1 : CARACTERISTIQUES DEMOGRAPHIQUES
+Name=SECTION1
+RecordTypeValue='1'
+RecordLen=92
+
+[Item]
+Label=Donnez votre nom
+Name=S1Q1
+Start=34
+Len=30
+DataType=Alpha
+
+[Item]
+Label=Quel âge avez vous?
+Name=S1Q2
+Start=64
+Len=2
+DataType=Numeric
+ZeroFill=Yes
+
+[Item]
+Label=Quel est votre sexe?
+Name=S1Q3
+Start=66
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Sexe de l'individu
+Name=S1Q3_VS1
+Value=1;Feminin
+Value=2;Non
+
+[Item]
+Label=Quelle est votre situation matrimoniale
+Name=S1Q4
+Start=67
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Situation matrimoniale
+Name=SIT_MAT_VS
+Value=1;Célibataire
+Value=2;Mariée
+Value=3;Divorcée
+Value=4;Veuve
+Value=5;Autre
+
+[Item]
+Label=Précisez autre
+Name=S1Q4_A
+Start=68
+Len=10
+DataType=Alpha
+
+[Item]
+Label=Avez vous des enfants?
+Name=S1Q5
+Start=78
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Avoir des enfants
+Name=S1Q5_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Quel est votre niveau d'étude?
+Name=S1Q6
+Start=79
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Niveau d'étude de l'individu
+Name=S1Q6_VS1
+Value=1;Aucun
+Value=2;Primaire
+Value=3;Secondaire
+Value=4;Supérieur
+
+[Item]
+Label=Quelle réligion pratiquez vous?
+Name=S1Q7
+Start=80
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Religion de l'individu
+Name=S1Q7_VS1
+Value=1;Islam
+Value=2;Catholicisme
+Value=3;Protestantisme
+Value=4;Religion africaine
+Value=5;Autre
+
+[Item]
+Label=Précisez autre
+Name=S1Q7_A
+Start=81
+Len=10
+DataType=Alpha
+
+[Item]
+Label=De quelle ethnie êtes vous?
+Name=S1Q8
+Start=91
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Ethnie de l'individu
+Name=S1Q8_VS1
+Value=1;Moaga
+Value=2;Peulh
+Value=3;Sénoufo
+Value=4;Gourmantché
+Value=5;Samo
+Value=6;Bissa
+Value=7;Gourounsi
+Value=8;Bwaba
+Value=9;Autre
+
+[Item]
+Label=Précisez autre
+Name=S1Q8_A
+Start=92
+Len=1
+DataType=Alpha
+
+[Record]
+Label=SECTION 2 : SITUATION PROFESSIONNELLE
+Name=SECTION2
+RecordTypeValue='2'
+RecordLen=87
+
+[Item]
+Label=Avez-vous déjà exercé un métier quelconque?
+Name=S2Q0
+Start=34
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Avez-vous déjà exercé un métier quelconque?
+Name=S2Q0_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Quelle est votre situation d'activité?
+Name=S2Q1
+Start=35
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Situation d'activité de l'individu
+Name=S2Q1_VS1
+Value=1;Actif
+Value=2;Inactif
+
+[Item]
+Label=Dans quel secteur d'activité évoluez-vous?
+Name=S2Q2
+Start=36
+Len=2
+DataType=Numeric
+
+[ValueSet]
+Label=Secteur d'activité de l'individu
+Name=S2Q2_VS1
+Value=1;Agriculture,sylviculture et pêche
+Value=2;Industries extractives
+Value=3;Industrie manufacturière
+Value=4;Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné
+Value=5;Production et distribution d'eau ; assainissement, gestion des déchets et dépollution
+Value=6;Construction
+Value=7;Commerce ; réparation d'automobiles et de motocycles
+Value=8;Transport et entreposage
+Value=9;Hébergement et restauration
+Value=10;Information et communication
+Value=11;Activités financières et d'assurance
+Value=12;Activité immobilières
+Value=13;Activités spécialisées, scientifiques et techniques
+Value=14;Activités de services administratifs et de soutien
+Value=15;Administration publique
+Value=16;Enseignement
+Value=17;Santé humaine et action sociale
+Value=18;Arts, spectacles et activités récréatives
+Value=19;Autres activités de services
+Value=20;Autre
+
+[Item]
+Label=Précisez autre
+Name=S2Q2_A
+Start=38
+Len=15
+DataType=Alpha
+
+[Item]
+Label=Quelle est la nature de votre activité?
+Name=S2Q3
+Start=53
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Nature de l'activité de l'individu
+Name=S2Q3_VS1
+Value=1;Formelle
+Value=2;Informelle
+
+[Item]
+Label=Depuis combien d'ans travaillez-vous dans ce secteur?
+Name=S2Q4
+Start=54
+Len=2
+DataType=Numeric
+ZeroFill=Yes
+
+[Item]
+Label=Quelle est votre catégorie socioprofessionnelle?
+Name=S2Q5
+Start=56
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Catégorie socioprofessionnelle de l'individu
+Name=S2Q5_VS1
+Value=1;Agriculture (dont éleveur)
+Value=2;Artisans
+Value=3;Commerçants
+Value=4;Professions libérales
+Value=5;Cadres supérieurs d'entreprises (dont chef d'entreprise)
+Value=6;Cadres moyens des entreprises
+Value=7;Employées
+Value=8;Ouvrières
+Value=9;Autre
+
+[Item]
+Label=Précisez autre
+Name=S2Q5_A
+Start=57
+Len=15
+DataType=Alpha
+
+[Item]
+Label=Quelle est la raison de votre inactivité?
+Name=S2Q6
+Start=72
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Raisons de l'inactivité de l'individu
+Name=S2Q6_VS1
+Value=1;Etudes
+Value=2;Chômage
+Value=3;Maladie
+Value=4;Empêchement familial
+Value=5;Autre
+
+[Item]
+Label=Précisez autre
+Name=S2Q6_A
+Start=73
+Len=15
+DataType=Alpha
+
+[Record]
+Label=SECTION 3 : DIFFICULTES PROFESSIONNELLES
+Name=SECTION3
+RecordTypeValue='3'
+RecordLen=197
+
+[Item]
+Label=Quelles sont les principales difficultés rencontrées dans l’exercice de votre profession ?
+Name=S3Q1
+Start=34
+Len=9
+DataType=Alpha
+
+[ValueSet]
+Label=Quelles sont les principales difficultés rencontrées dans l’exercice de votre profession ?
+Name=S3Q1_VS1
+Value='A        ';Conflits avec les conflits avec les collaborateurs
+Value='B        ';Problèmes familiaux (dont conjugaux)
+Value='C        ';Maladies
+Value='D        ';Stress professionnel
+Value='E        ';Burnout
+Value='F        ';Difficultés administratives
+Value='G        ';Manque de ressource (finance)
+Value='H        ';Discrimination
+Value='I        ';Autre
+
+[Item]
+Label=Difficulté_choix
+Name=S3Q1_CHX
+Start=34
+Len=1
+ItemType=SubItem
+DataType=Alpha
+Occurrences=9
+
+[Item]
+Label=Conflits avec les conflits avec les collaborateurs
+Name=S3Q1A
+Start=43
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Conflits avec les conflits avec les collaborateurs
+Name=S3Q1A_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Problèmes familiaux (dont conjugaux)
+Name=S3Q1B
+Start=44
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Problèmes familiaux (dont conjugaux)
+Name=S3Q1B_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Maladies
+Name=S3Q1C
+Start=45
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Maladies
+Name=S3Q1C_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Stress professionnel
+Name=S3Q1D
+Start=46
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Stress professionnel
+Name=S3Q1D_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Burnout
+Name=S3Q1E
+Start=47
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Burnout
+Name=S3Q1E_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Difficultés administratives
+Name=S3Q1F
+Start=48
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Difficultés administratives
+Name=S3Q1F_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Manque de ressource (finance)
+Name=S3Q1G
+Start=49
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Manque de ressource (finance)
+Name=S3Q1G_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Discrimination
+Name=S3Q1H
+Start=50
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Discrimination
+Name=S3Q1H_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Autre
+Name=S3Q1I
+Start=51
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Autre
+Name=S3Q1I_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Précisez autre
+Name=S3Q1_A
+Start=52
+Len=15
+DataType=Alpha
+
+[Item]
+Label=Quelles sont difficultés spécifiques aux femmes (que les femmes rencontrent mais que les hommes ne rencontrent pas) ?
+Name=S3Q2
+Start=67
+Len=9
+DataType=Alpha
+
+[ValueSet]
+Label=Quelles sont difficultés spécifiques aux femmes (que les femmes rencontrent mais que les hommes ne rencontrent pas) ?
+Name=S3Q2_VS1
+Value='A        ';Conflits avec les conflits avec les collaborateurs
+Value='B        ';Problèmes familiaux (dont conjugaux)
+Value='C        ';Maladies
+Value='D        ';Stress professionnel
+Value='E        ';Burnout
+Value='F        ';Difficultés administratives
+Value='G        ';Manque de ressource (finance)
+Value='H        ';Discrimination
+Value='I        ';Autre
+
+[Item]
+Label=Difficultés spécifiques aux femmes_choix
+Name=S3Q2_CHX
+Start=67
+Len=1
+ItemType=SubItem
+DataType=Alpha
+Occurrences=9
+
+[Item]
+Label=Conflits avec les conflits avec les collaborateurs
+Name=S3Q2A
+Start=76
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Conflits avec les conflits avec les collaborateurs
+Name=S3Q2A_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Problèmes familiaux (dont conjugaux)
+Name=S3Q2B
+Start=77
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Problèmes familiaux (dont conjugaux)
+Name=S3Q2B_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Maladies
+Name=S3Q2C
+Start=78
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Maladies
+Name=S3Q2C_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Stress professionnel
+Name=S3Q2D
+Start=79
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Stress professionnel
+Name=S3Q2D_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Burnout
+Name=S3Q2E
+Start=80
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Burnout
+Name=S3Q2E_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Difficultés administratives
+Name=S3Q2F
+Start=81
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Difficultés administratives
+Name=S3Q2F_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Manque de ressource (finance)
+Name=S3Q2G
+Start=82
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Manque de ressource (finance)
+Name=S3Q2G_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Discrimination
+Name=S3Q2H
+Start=83
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Discrimination
+Name=S3Q2H_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Autre
+Name=S3Q2I
+Start=84
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Autre
+Name=S3Q2I_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Précisez autre
+Name=S3Q2_A
+Start=85
+Len=30
+DataType=Alpha
+
+[Item]
+Label=Avez-vous des responsabilités familiales (dont conjugales)?
+Name=S3Q3
+Start=115
+Len=1
+DataType=Alpha
+
+[ValueSet]
+Label=Responsabilité familiales
+Name=S3Q3_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Ces responsabilités ont-elles un impact négatif la vie professionnelle ?
+Name=S3Q4
+Start=116
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Impact négatif
+Name=S3Q4_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Quels sont les effets de la maternité sur votre carrière professionnelle ?
+Name=S3Q5
+Start=117
+Len=5
+DataType=Alpha
+
+[ValueSet]
+Label=Quels sont les effets de la maternité sur votre carrière professionnelle ?
+Name=S3Q5_VS1
+Value='A    ';Incapacité à chercher du travail
+Value='B    ';Perte d’emploi
+Value='C    ';Perte de promotion
+Value='D    ';Perte de revenu (réduction de salaire)
+Value='E    ';Autre
+
+[Item]
+Label=Effets_choix
+Name=S3Q5_CHX
+Start=117
+Len=1
+ItemType=SubItem
+DataType=Alpha
+Occurrences=5
+
+[Item]
+Label=Incapacité à chercher du travail
+Name=S3Q5A
+Start=122
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Perte d’emploi
+Name=S3Q5B
+Start=123
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Perte de promotion
+Name=S3Q5C
+Start=124
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Perte de revenu (réduction de salaire)
+Name=S3Q5D
+Start=125
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Autre
+Name=S3Q5E
+Start=126
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Précisez autre
+Name=S3Q5_A
+Start=127
+Len=30
+DataType=Alpha
+
+[Item]
+Label=Avez-vous été harcelée dans le cadre de votre vie professionnelle ?
+Name=S3Q6
+Start=157
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Harcellement
+Name=S3Q6_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=De quels types de harcèlements avez-vous été victimes ?
+Name=S3Q7
+Start=158
+Len=4
+DataType=Alpha
+
+[ValueSet]
+Label=De quels types de harcèlements avez-vous été victimes ?
+Name=S3Q7_VS1
+Value='A   ';Harcèlement sexuel
+Value='B   ';Harcèlement verbal
+Value='C   ';Autre
+
+[Item]
+Label=Types de harcèlements_choix
+Name=S3Q7_CHX
+Start=158
+Len=1
+ItemType=SubItem
+DataType=Numeric
+Occurrences=3
+
+[Item]
+Label=Harcèlement sexuel
+Name=S3Q7A
+Start=162
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Harcèlement verbal
+Name=S3Q7B
+Start=163
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Autre
+Name=S3Q7C
+Start=164
+Len=1
+DataType=Numeric
+
+[Item]
+Label=Précisez autre
+Name=S3Q7_A
+Start=165
+Len=30
+DataType=Alpha
+
+[Item]
+Label=Avez-vous été corrompue sexuelle dans le cadre de votre vie professionnelle ?
+Name=S3Q8
+Start=195
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Corruption sexuelle
+Name=S3Q8_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Avez-vous été victime de discrimination (liée au genre) dans le cadre de votre vie professionnelle ?
+Name=S3Q9
+Start=196
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Avez-vous été victime de discrimination (liée au genre) dans le cadre de votre vie professionnelle ?
+Name=S3Q9_VS1
+Value=1;Oui
+Value=2;Non
+
+[Item]
+Label=Bénéficiez-vous du soutien de votre conjoint dans le cadre de votre vie professionnelle ?
+Name=S3Q10
+Start=197
+Len=1
+DataType=Numeric
+
+[ValueSet]
+Label=Soutien de votre conjoint
+Name=S3Q10_VS1
+Value=1;Oui
+Value=2;Non

@@ -1,0 +1,15 @@
+﻿[CSPro Application]
+Version=CSPro 7.7
+Label=TABULATIONS
+Name=TABULATIONS
+AppType=Tabulation
+[External Dictionaries]
+File=.\Tabulations.xtb.wrk.dcf
+[AppCode]
+File=.\Tabulations.xtb.apc
+[Message]
+File=.\Tabulations.xtb.mgf
+[TabSpecs]
+File=.\Tabulations.xts
+[Dictionary Types]
+Dict-Type=.\Tabulations.xtb.wrk.dcf,Working

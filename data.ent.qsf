@@ -1,0 +1,149 @@
+﻿---
+fileType: Question Text
+version: CSPro 7.7
+languages:
+  - name: EN
+    label: English
+styles:
+  - name: Normal
+    className: normal
+    css: |
+      font-family: Arial;font-size: 16px;
+  - name: Instruction
+    className: instruction
+    css: |
+      font-family: Arial;font-size: 14px;color: #0000FF;
+  - name: Heading 1
+    className: heading1
+    css: |
+      font-family: Arial;font-size: 36px;
+  - name: Heading 2
+    className: heading2
+    css: |
+      font-family: Arial;font-size: 24px;
+  - name: Heading 3
+    className: heading3
+    css: |
+      font-family: Arial;font-size: 18px;
+questions:
+  - name: DICO_DICT.S0Q1
+    conditions:
+      - questionText:
+          EN: |
+            <p style="text-align: left;">Quelles est votre région d'habitation?</p><p style="text-align: left;"><span class="instruction">﻿Choisissez parmi les 13 régions du Burkina-Faso</span><span style="font-size: 14px;">﻿</span><p></p></p>
+  - name: DICO_DICT.S0Q2
+    conditions:
+      - questionText:
+          EN: |
+            <p>Quelle est votre ville provinciale?</p><p><span class="instruction">﻿Choisir parmi les chefs-lieux de province</span><br></p><p></p><p></p><p></p>
+  - name: DICO_DICT.S1Q2
+    conditions:
+      - questionText:
+          EN: |
+            <p>Entrez votre âge</p><p><span class="instruction">﻿Minimum 18 ans</span><br></p>
+  - name: DICO_DICT.S1Q4
+    conditions:
+      - questionText:
+          EN: |
+            Donnez, votre situation matrimoniale?<p></p>
+  - name: DICO_DICT.S1Q4_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser votre situation matrimoniale<p></p>
+  - name: DICO_DICT.S1Q7_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser la réligion<p></p>
+  - name: DICO_DICT.S1Q8_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser l'autre ethnie<p></p>
+  - name: DICO_DICT.S2Q0
+    conditions:
+      - questionText:
+          EN: |
+            <p>Avez vous une certaine expérience professionnelle?</p><p><br></p>
+  - name: DICO_DICT.S2Q1
+    conditions:
+      - questionText:
+          EN: |
+            Excercez vous un métier actuellement?<p></p>
+  - name: DICO_DICT.S2Q2_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser l'autre secteur<p></p>
+  - name: DICO_DICT.S2Q4
+    conditions:
+      - questionText:
+          EN: |
+            Donnez le nombre d'années d'expérience<p></p>
+  - name: DICO_DICT.S2Q5
+    conditions:
+      - questionText:
+          EN: |
+            Donner la catégorie socio-professionnelle<p></p>
+  - name: DICO_DICT.S2Q6_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser la raison<p></p>
+  - name: DICO_DICT.S3Q1
+    conditions:
+      - questionText:
+          EN: |
+            Quelles sont les principales difficultés rencontrées dans l'exercice de votre profession durant votre carrière?<p></p>
+  - name: DICO_DICT.S3Q1_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser la difficulté<p></p>
+  - name: DICO_DICT.S3Q2
+    conditions:
+      - questionText:
+          EN: |
+            Parmi ces difficultés, choisissez celles qui sont principalement rencontrées par les femmes?<p></p>
+  - name: DICO_DICT.S3Q2_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser la difficulté<p></p>
+  - name: DICO_DICT.S3Q3
+    conditions:
+      - questionText:
+          EN: |
+            
+  - name: DICO_DICT.S3Q5
+    conditions:
+      - questionText:
+          EN: |
+            Choisir les effets auxquels vous faites face du fait de la maternité<p></p>
+  - name: DICO_DICT.S3Q5_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser l'effet auquel vous faites face?<p></p>
+  - name: DICO_DICT.S3Q7_A
+    conditions:
+      - questionText:
+          EN: |
+            Merci de préciser le type de harcèlement&nbsp;<p></p>
+  - name: DICO_DICT.S3Q8
+    conditions:
+      - questionText:
+          EN: |
+            Avez vous déjà été impliquée dans un acte de corruption?<p></p>
+  - name: DICO_DICT.S3Q9
+    conditions:
+      - questionText:
+          EN: |
+            Dans le cadre professionnel, avez-vous déjà été victime de discrimination?<p></p>
+  - name: DICO_DICT.S3Q10
+    conditions:
+      - questionText:
+          EN: |
+            Votre coinjoint vous soutient-il dans le cadre de votre vie professionnelle?<p></p>
+...

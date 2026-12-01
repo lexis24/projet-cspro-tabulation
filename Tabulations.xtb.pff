@@ -1,0 +1,15 @@
+﻿[Run Information]
+Version=CSPro 7.7
+AppType=Tabulation
+Operation=All
+
+[Files]
+Application=.\Tabulations.xtb
+InputData=.\Bdonnees.csdb
+OutputTBW=.\Tabulations.xtb.tbw
+Listing=.\Tabulations.xtb.lst
+
+[Parameters]
+ViewListing=OnError
+ViewResults=No
+InputOrder=Sequential

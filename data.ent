@@ -1,0 +1,23 @@
+﻿[CSPro Application]
+Version=CSPro 7.7
+Label=DATA
+Name=DATA
+AppType=DataEntry
+OperatorID=No
+CAPI=Yes
+CreateListing=No
+CreateLog=No
+ShowErrorMessageNumbers=No
+ComboBoxShowOnlyDiscreteValues=Yes
+ParadataCollection=AllEvents
+ParadataDeviceStateMinutes=5
+[AppCode]
+File=.\data.ent.apc
+[Message]
+File=.\data.ent.mgf
+[Help]
+File=.\data.ent.qsf
+[Forms]
+File=.\data.fmf
+[Dictionary Types]
+Dict-Type=.\dico.dcf,Input,.\data.fmf

@@ -1,0 +1,2376 @@
+﻿[TabSpecs]
+Version=CSPro 7.7
+Label=Tabulations
+Name=TABULATIONS_TF
+GenerateLogic=Yes
+InputDataFilename=Bdonnees.csdb
+ 
+[Dictionaries]
+File=.\dico.dcf
+[TabSetFormat]
+Name=TabSetFmt, default
+ThousandsSeparator=' '
+DecimalSeparator=','
+ZeroMask='-'
+ZeroRoundMask='*'
+Suppressed='SSS'
+DigitGrouping=Thousands
+ZeroBeforeDecimal=Yes
+ForeignKey='Frequency'
+ForeignKey='and'
+ForeignKey='to'
+ForeignKey='Total'
+ForeignKey='Standard Deviation'
+ForeignKey='by'
+ForeignKey='(Percents)'
+ForeignKey='Mean'
+ForeignKey='Maximum'
+ForeignKey='Table'
+ForeignKey='for'
+ForeignKey='Percentile'
+ForeignKey='Mode'
+ForeignKey='Minimum'
+ForeignKey='Proportion'
+ForeignKey='Median'
+ForeignKey='Variance'
+ForeignKey='Percent'
+ForeignKey='Undefined'
+ForeignKey='(Weighted)'
+ForeignKey='Cumulative'
+ForeignKey='<Value has no label>'
+ForeignKey='Number'
+TitleTemplate='Table %s.'
+Continuation=' (continued)'
+MeasurementSystem=MetricUnits
+
+[TableFormat]
+Name=TableFmt, default
+BorderLeft=None
+BorderTop=None
+BorderRight=None
+BorderBottom=None
+LeftLeadering=None
+RightLeadering=None
+ReaderBreak=None
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 1
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 2
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 3
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 4
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 5
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 6
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 7
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+[TableFormat]
+Name=TableFmt, 8
+BorderLeft=Thin
+BorderTop=Thin
+BorderRight=Thin
+BorderBottom=Thin
+IncludeSubTitle=No
+IncludePageNote=No
+IncludeEndNote=No
+
+
+[TallyFormat]
+Name=RowTallyFmt, default
+IncludeUndefined=No
+DumpUndefined=No
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Counts
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 6
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Total Percent
+PercentType=SameAsPercent
+
+[TallyStatistic]
+Type=Counts
+
+[TallyStatistic]
+Type=Percents
+PercentType=Column
+PercentInterleaved=Yes
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 7
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Total Percent
+PercentType=SameAsPercent
+
+[TallyStatistic]
+Type=Counts
+
+[TallyStatistic]
+Type=Percents
+PercentType=Column
+PercentInterleaved=Yes
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 11
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Total Percent
+PercentType=SameAsPercent
+
+[TallyStatistic]
+Type=Counts
+
+[TallyStatistic]
+Type=Percents
+PercentType=Column
+PercentInterleaved=Yes
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 15
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Total Percent
+PercentType=SameAsPercent
+
+[TallyStatistic]
+Type=Counts
+
+[TallyStatistic]
+Type=Percents
+PercentType=Column
+PercentInterleaved=Yes
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, default
+IncludeUndefined=No
+DumpUndefined=No
+[TallyStatistic]
+Type=Total
+
+[TallyStatistic]
+Type=Total Percent
+PercentType=SameAsPercent
+
+[TallyStatistic]
+Type=Counts
+
+[TallyStatistic]
+Type=Percents
+PercentType=Column
+PercentInterleaved=Yes
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 20
+[TallyStatistic]
+Type=Total
+
+
+[TallyFormat]
+Name=ColumnTallyFmt, 21
+[TallyStatistic]
+Type=Total
+
+
+[TablePrintFormat]
+Name=TblPrintFmt, default
+TableLayout=LeftStandard
+PageBreakBeforeTable=Yes
+TblHorzCenter=No
+TblVertCenter=No
+PaperType=A4
+PageOrientation=Portrait
+PrinterDevice=Microsoft Print to PDF
+PrinterDriver=winspool
+PrinterOutput=PORTPROMPT:
+MarginTop=2,54
+MarginBottom=2,54
+MarginLeft=2,54
+MarginRight=2,54
+HeaderFrequency=TopOfPage
+
+[DataCellFormat]
+Name=SpannerFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Center
+VertAlign=Middle
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=Thin
+LineBottom=Thin
+LineLeft=Thin
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+ExtendLines=Yes
+NumDecimals=NotApplicable
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Right
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=Thin
+LineBottom=Thin
+LineLeft=Thin
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+ExtendIndentation=Yes
+NumDecimals=Zero
+HideZeroRow=No
+
+[DataCellFormat]
+Name=CaptionFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Middle
+TextColor=0
+FillColor=16777215
+IndentLeft=0,32
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=No
+NumDecimals=NotApplicable
+HideZeroRow=No
+
+[DataCellFormat]
+Name=StubFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+ExtendFont=Yes
+NumDecimals=Zero
+HideZeroRow=No
+
+[DataCellFormat]
+Name=DataCellFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Right
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=NotApplicable
+LineBottom=NotApplicable
+LineLeft=NotApplicable
+LineRight=NotApplicable
+Hidden=NotApplicable
+SpanCells=NotApplicable
+NumDecimals=Zero
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 1
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 2
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 3
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 11
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 12
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 13
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 14
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 15
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 16
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 17
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 18
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 19
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 20
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 21
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 25
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 26
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 27
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 33
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 34
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 35
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 36
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 37
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 38
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 39
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 40
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 41
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 42
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 43
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[DataCellFormat]
+Name=ColumnHeadFmt, 44
+SpanCells=NotApplicable
+NumDecimals=One
+HideZeroRow=No
+
+[Format]
+Name=TitleFmt, default
+Font=-016 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+
+[Format]
+Name=SubTitleFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+
+[Format]
+Name=StubHead, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Middle
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=Thin
+LineBottom=Thin
+LineLeft=None
+LineRight=Thin
+Hidden=No
+SpanCells=NotApplicable
+ExtendLines=Yes
+
+[Format]
+Name=SecondaryStubHead, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Right
+VertAlign=Middle
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=Thin
+LineBottom=Thin
+LineLeft=Thin
+LineRight=Thin
+Hidden=No
+SpanCells=NotApplicable
+ExtendLines=Yes
+
+[Format]
+Name=HeaderLeftFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=&F
+
+[Format]
+Name=HeaderCenterFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Center
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=
+
+[Format]
+Name=HeaderRightFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Right
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=&D
+
+[Format]
+Name=FooterLeftFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=
+
+[Format]
+Name=FooterCenterFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Center
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=- &P -
+
+[Format]
+Name=FooterRightFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Right
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+Custom=
+
+[Format]
+Name=PageNoteFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+
+[Format]
+Name=EndNoteFmt, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Top
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=NotApplicable
+
+[Format]
+Name=AreaCaption, default
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial
+HorzAlign=Left
+VertAlign=Bottom
+TextColor=0
+FillColor=16777215
+IndentLeft=0,00
+IndentRight=0,00
+LineTop=None
+LineBottom=None
+LineLeft=None
+LineRight=None
+Hidden=No
+SpanCells=No
+ExtendLines=Yes
+
+[Format]
+Name=StubHead, 1
+Font=-013 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0034 Arial Rounded MT Bold
+IndentLeft=0,00
+IndentRight=0,00
+Hidden=No
+SpanCells=NotApplicable
+ExtendLines=Yes
+
+ 
+[Table]
+Name=TABLE1
+Num=1
+ 
+Format=TableFmt, 1
+[Title]
+Label="Table 1. Niveau d'étude de l'individu by Avoir des enfants"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Niveau d'étude de l'individu"
+Format=StubHead, 1
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S1Q6_VS1
+Label=Niveau d'étude de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Aucun
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Primaire
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Secondaire
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Supérieur
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S1Q5_VS1
+Label=Avoir des enfants
+VarType=Dict
+Format=ColumnTallyFmt, 6
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 1
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 2
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 3
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE1
+Size=5,6
+Row=43,000000000  100,000000000  27,000000000  16,000000000  100,000000000  100,000000000
+Row=1,000000000  2,325581395  ,000000000  1,000000000  ,000000000  6,250000000
+Row=9,000000000  20,930232558  5,000000000  4,000000000  18,518518519  25,000000000
+Row=19,000000000  44,186046512  14,000000000  5,000000000  51,851851852  31,250000000
+Row=14,000000000  32,558139535  8,000000000  6,000000000  29,629629630  37,500000000
+ 
+[Table]
+Name=TABLE2
+Num=2
+ 
+Format=TableFmt, 2
+[Title]
+Label="Table 2. Raisons de l'inactivité de l'individu"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Raisons de l'inactivité de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S2Q6_VS1
+Label=Raisons de l'inactivité de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Etudes
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Chômage
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Maladie
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Empêchement familial
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=SYSTEM_TOTAL
+Label=System Total
+VarType=Dict
+Format=ColumnTallyFmt, 20
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE2
+Size=6,1
+Row=10,000000000
+Row=3,000000000
+Row=4,000000000
+Row=1,000000000
+Row=2,000000000
+Row=,000000000
+ 
+[Table]
+Name=TABLE3
+Num=3
+ 
+Format=TableFmt, 3
+[Title]
+Label="Table 3. Ethnie de l'individu by Religion de l'individu"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Ethnie de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S1Q8_VS1
+Label=Ethnie de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Moaga
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Peulh
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Sénoufo
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Gourmantché
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Samo
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Bissa
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Gourounsi
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Bwaba
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S1Q7_VS1
+Label=Religion de l'individu
+VarType=Dict
+Format=ColumnTallyFmt, 7
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 11
+ 
+[Value]
+Label=Islam
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 12
+ 
+[Value]
+Label=Catholicisme
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 13
+ 
+[Value]
+Label=Protestantisme
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 14
+ 
+[Value]
+Label=Religion africaine
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 15
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 16
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE3
+Size=10,12
+Row=43,000000000  100,000000000  23,000000000  10,000000000  6,000000000  4,000000000  ,000000000  100,000000000  100,000000000  100,000000000  100,000000000  ,000000000
+Row=14,000000000  32,558139535  10,000000000  1,000000000  2,000000000  1,000000000  ,000000000  43,478260870  10,000000000  33,333333333  25,000000000  ,000000000
+Row=7,000000000  16,279069767  5,000000000  2,000000000  ,000000000  ,000000000  ,000000000  21,739130435  20,000000000  ,000000000  ,000000000  ,000000000
+Row=2,000000000  4,651162791  1,000000000  ,000000000  1,000000000  ,000000000  ,000000000  4,347826087  ,000000000  16,666666667  ,000000000  ,000000000
+Row=5,000000000  11,627906977  2,000000000  2,000000000  1,000000000  ,000000000  ,000000000  8,695652174  20,000000000  16,666666667  ,000000000  ,000000000
+Row=5,000000000  11,627906977  2,000000000  2,000000000  1,000000000  ,000000000  ,000000000  8,695652174  20,000000000  16,666666667  ,000000000  ,000000000
+Row=3,000000000  6,976744186  1,000000000  1,000000000  1,000000000  ,000000000  ,000000000  4,347826087  10,000000000  16,666666667  ,000000000  ,000000000
+Row=2,000000000  4,651162791  ,000000000  ,000000000  ,000000000  2,000000000  ,000000000  ,000000000  ,000000000  ,000000000  50,000000000  ,000000000
+Row=4,000000000  9,302325581  2,000000000  1,000000000  ,000000000  1,000000000  ,000000000  8,695652174  10,000000000  ,000000000  25,000000000  ,000000000
+Row=1,000000000  2,325581395  ,000000000  1,000000000  ,000000000  ,000000000  ,000000000  ,000000000  10,000000000  ,000000000  ,000000000  ,000000000
+ 
+[Table]
+Name=TABLE4
+Num=4
+ 
+[Title]
+Label="Table 4. Secteur d'activité de l'individu"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Secteur d'activité de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S2Q2_VS1
+Label=Secteur d'activité de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Agriculture,sylviculture et pêche
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Industries extractives
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Industrie manufacturière
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Production et distribution d'eau ; assainissement, gestion des déchets et dépollution
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Construction
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Commerce ; réparation d'automobiles et de motocycles
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Transport et entreposage
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Hébergement et restauration
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Information et communication
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités financières et d'assurance
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activité immobilières
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités spécialisées, scientifiques et techniques
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités de services administratifs et de soutien
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Administration publique
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Enseignement
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Santé humaine et action sociale
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Arts, spectacles et activités récréatives
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autres activités de services
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=SYSTEM_TOTAL
+Label=System Total
+VarType=Dict
+Format=ColumnTallyFmt, 21
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE4
+Size=21,1
+Row=32,000000000
+Row=2,000000000
+Row=1,000000000
+Row=3,000000000
+Row=1,000000000
+Row=,000000000
+Row=1,000000000
+Row=4,000000000
+Row=2,000000000
+Row=3,000000000
+Row=2,000000000
+Row=,000000000
+Row=4,000000000
+Row=1,000000000
+Row=,000000000
+Row=4,000000000
+Row=4,000000000
+Row=,000000000
+Row=,000000000
+Row=,000000000
+Row=,000000000
+ 
+[Table]
+Name=TABLE5
+Num=5
+ 
+[Title]
+Label="Table 5. Catégorie socioprofessionnelle de l'individu by Corruption sexuelle"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Catégorie socioprofessionnelle de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S2Q5_VS1
+Label=Catégorie socioprofessionnelle de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Agriculture (dont éleveur)
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Artisans
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Commerçants
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Professions libérales
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Cadres supérieurs d'entreprises (dont chef d'entreprise)
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Cadres moyens des entreprises
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Employées
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Ouvrières
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S3Q8_VS1
+Label=Corruption sexuelle
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=VSetValue
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 36
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 37
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 38
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE5
+Size=10,6
+Row=32,000000000  100,000000000  11,000000000  21,000000000  100,000000000  100,000000000
+Row=2,000000000  6,250000000  1,000000000  1,000000000  9,090909091  4,761904762
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=5,000000000  15,625000000  ,000000000  5,000000000  ,000000000  23,809523810
+Row=3,000000000  9,375000000  ,000000000  3,000000000  ,000000000  14,285714286
+Row=4,000000000  12,500000000  2,000000000  2,000000000  18,181818182  9,523809524
+Row=9,000000000  28,125000000  7,000000000  2,000000000  63,636363636  9,523809524
+Row=9,000000000  28,125000000  1,000000000  8,000000000  9,090909091  38,095238095
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+ 
+[Table]
+Name=TABLE6
+Num=6
+ 
+Format=TableFmt, 4
+[Title]
+Label="Table 6. Corruption sexuelle by Niveau d'étude de l'individu"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label='Corruption sexuelle'
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S3Q8_VS1
+Label=Corruption sexuelle
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S1Q6_VS1
+Label=Niveau d'étude de l'individu
+VarType=Dict
+Format=ColumnTallyFmt, 11
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 17
+ 
+[Value]
+Label=Aucun
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 18
+ 
+[Value]
+Label=Primaire
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 19
+ 
+[Value]
+Label=Secondaire
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 20
+ 
+[Value]
+Label=Supérieur
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 21
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE6
+Size=3,10
+Row=43,000000000  100,000000000  1,000000000  9,000000000  19,000000000  14,000000000  100,000000000  100,000000000  100,000000000  100,000000000
+Row=14,000000000  32,558139535  1,000000000  3,000000000  6,000000000  4,000000000  100,000000000  33,333333333  31,578947368  28,571428571
+Row=29,000000000  67,441860465  ,000000000  6,000000000  13,000000000  10,000000000  ,000000000  66,666666667  68,421052632  71,428571429
+ 
+[Table]
+Name=TABLE7
+Num=7
+ 
+Format=TableFmt, 5
+[Title]
+Label='Table 7. Corruption sexuelle by discrimination'
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label='Corruption sexuelle'
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S3Q8_VS1
+Label=Corruption sexuelle
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S3Q9_VS1
+Label=discrimination
+VarType=Dict
+Format=ColumnTallyFmt, 15
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 25
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 26
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 27
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE7
+Size=3,6
+Row=43,000000000  100,000000000  33,000000000  10,000000000  100,000000000  100,000000000
+Row=14,000000000  32,558139535  12,000000000  2,000000000  36,363636364  20,000000000
+Row=29,000000000  67,441860465  21,000000000  8,000000000  63,636363636  80,000000000
+ 
+[Table]
+Name=TABLE8
+Num=8
+ 
+Format=TableFmt, 6
+[Title]
+Label="Table 8. Religion de l'individu by Corruption sexuelle"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Religion de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S1Q7_VS1
+Label=Religion de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Islam
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Catholicisme
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Protestantisme
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Religion africaine
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S3Q8_VS1
+Label=Corruption sexuelle
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=VSetValue
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 39
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 40
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 41
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE8
+Size=6,6
+Row=43,000000000  100,000000000  14,000000000  29,000000000  100,000000000  100,000000000
+Row=23,000000000  53,488372093  6,000000000  17,000000000  42,857142857  58,620689655
+Row=10,000000000  23,255813953  2,000000000  8,000000000  14,285714286  27,586206897
+Row=6,000000000  13,953488372  4,000000000  2,000000000  28,571428571  6,896551724
+Row=4,000000000  9,302325581  2,000000000  2,000000000  14,285714286  6,896551724
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+ 
+[Table]
+Name=TABLE9
+Num=9
+ 
+Format=TableFmt, 7
+[Title]
+Label="Table 9. Religion de l'individu by discrimination"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Religion de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S1Q7_VS1
+Label=Religion de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Islam
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Catholicisme
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Protestantisme
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Religion africaine
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S3Q9_VS1
+Label=discrimination
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=VSetValue
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 42
+ 
+[Value]
+Label=Oui
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 43
+ 
+[Value]
+Label=Non
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 44
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE9
+Size=6,6
+Row=43,000000000  100,000000000  33,000000000  10,000000000  100,000000000  100,000000000
+Row=23,000000000  53,488372093  18,000000000  5,000000000  54,545454545  50,000000000
+Row=10,000000000  23,255813953  8,000000000  2,000000000  24,242424242  20,000000000
+Row=6,000000000  13,953488372  4,000000000  2,000000000  12,121212121  20,000000000
+Row=4,000000000  9,302325581  3,000000000  1,000000000  9,090909091  10,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+ 
+[Table]
+Name=TABLE10
+Num=10
+ 
+Format=TableFmt, 8
+[Title]
+Label="Table 10. Secteur d'activité de l'individu by Nature de l'activité de l'individu"
+ 
+[SubTitle]
+Label=''
+ 
+[PageNote]
+Label=''
+ 
+[EndNote]
+Label=''
+ 
+[HeaderLeft]
+Label=''
+ 
+[HeaderCenter]
+Label=''
+ 
+[HeaderRight]
+Label=''
+ 
+[FooterLeft]
+Label=''
+ 
+[FooterCenter]
+Label=''
+ 
+[FooterRight]
+Label=''
+ 
+[StubHead]
+Label="Secteur d'activité de l'individu"
+ 
+[SecondaryStubHead]
+Label=''
+ 
+[AreaCaption]
+Label='%AreaName%'
+ 
+[OneRowColTotal]
+Label=''
+ 
+ 
+[Rows]
+ 
+[Variable]
+Name=S2Q2_VS1
+Label=Secteur d'activité de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Agriculture,sylviculture et pêche
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Industries extractives
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Industrie manufacturière
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Production et distribution d'eau ; assainissement, gestion des déchets et dépollution
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Construction
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Commerce ; réparation d'automobiles et de motocycles
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Transport et entreposage
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Hébergement et restauration
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Information et communication
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités financières et d'assurance
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activité immobilières
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités spécialisées, scientifiques et techniques
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Activités de services administratifs et de soutien
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Administration publique
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Enseignement
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Santé humaine et action sociale
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Arts, spectacles et activités récréatives
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autres activités de services
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[Value]
+Label=Autre
+TabValueType=VSetValue
+TabValueStatIndex=1
+ 
+[EndVar]
+ 
+[Cols]
+ 
+[Variable]
+Name=S2Q3_VS1
+Label=Nature de l'activité de l'individu
+VarType=Dict
+ 
+[Value]
+Label=Total
+TabValueType=Total
+TabValueStatIndex=0
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=1
+Format=ColumnHeadFmt, 33
+ 
+[Value]
+Label=Formelle
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 34
+ 
+[Value]
+Label=Informelle
+TabValueType=VSetValue
+TabValueStatIndex=2
+ 
+[Value]
+Label=Percent
+TabValueType=Percent
+TabValueStatIndex=3
+Format=ColumnHeadFmt, 35
+ 
+[EndVar]
+ 
+[Data]
+ 
+[Cells]
+TableName=TABLE10
+Size=21,6
+Row=32,000000000  100,000000000  23,000000000  9,000000000  100,000000000  100,000000000
+Row=2,000000000  6,250000000  2,000000000  ,000000000  8,695652174  ,000000000
+Row=1,000000000  3,125000000  1,000000000  ,000000000  4,347826087  ,000000000
+Row=3,000000000  9,375000000  1,000000000  2,000000000  4,347826087  22,222222222
+Row=1,000000000  3,125000000  1,000000000  ,000000000  4,347826087  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=1,000000000  3,125000000  ,000000000  1,000000000  ,000000000  11,111111111
+Row=4,000000000  12,500000000  2,000000000  2,000000000  8,695652174  22,222222222
+Row=2,000000000  6,250000000  1,000000000  1,000000000  4,347826087  11,111111111
+Row=3,000000000  9,375000000  3,000000000  ,000000000  13,043478261  ,000000000
+Row=2,000000000  6,250000000  2,000000000  ,000000000  8,695652174  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=4,000000000  12,500000000  3,000000000  1,000000000  13,043478261  11,111111111
+Row=1,000000000  3,125000000  1,000000000  ,000000000  4,347826087  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=4,000000000  12,500000000  3,000000000  1,000000000  13,043478261  11,111111111
+Row=4,000000000  12,500000000  3,000000000  1,000000000  13,043478261  11,111111111
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+Row=,000000000  ,000000000  ,000000000  ,000000000  ,000000000  ,000000000
+ 
+[Level]
+Table=TABLE1
+Table=TABLE2
+Table=TABLE3
+Table=TABLE4
+Table=TABLE5
+Table=TABLE6
+Table=TABLE7
+Table=TABLE8
+Table=TABLE9
+Table=TABLE10

@@ -1,0 +1,8 @@
+﻿[Run Information]
+Version=CSPro 7.7
+AppType=Entry
+
+[Files]
+Application=.\data.ent
+InputData=.\Bdonnes.csdb
+Paradata=.\data.cslog
